@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: pink;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    background: hotpink;
+    border: none;
+    color: white;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+#finalLove {
+    font-size: 48px;
+    color: red;
+    margin-top: 30px;
+    animation: pop 1.5s ease-in-out infinite;
+}
+
+@keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Falling Hearts & Flowers */
+.fall {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear infinite;
+  z-index: 0;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-50px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
